@@ -29,10 +29,10 @@ export const pathFields: PathFieldMeta[] = [
   },
   {
     key: 'larpExe',
-    label: 'VODKA Core (vodka.exe)',
-    shortLabel: 'vodka.exe',
+    label: 'EXTREMELEONIDAX Core (extremeleonidax.exe)',
+    shortLabel: 'extremeleonidax.exe',
     ext: 'exe',
-    help: 'Path to vodka.exe',
+    help: 'Path to extremeleonidax.exe',
   },
   {
     key: 'dataDir',
