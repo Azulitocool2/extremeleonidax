@@ -1,3 +1,5 @@
+> **Extremeleonidax** es un fork de [VODKA](https://github.com/skuza-oss/vodka) de **skuza**, modificado por **Azulitocool2**. Licencia GPL-3.0-or-later. Los créditos del proyecto original se mantienen abajo.
+
 # EXTREMELEONIDAX
 
 **[💬 Join VODKA on Fluxer](https://fluxer.gg/KWtkSeP9)** · **[☕ Support on Ko-fi](https://ko-fi.com/skuza)**

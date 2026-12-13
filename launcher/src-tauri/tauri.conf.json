@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "OnionExtreme",
+  "productName": "Extremeleonidax",
   "version": "0.7.0",
-  "identifier": "app.skuza.vodka",
+  "identifier": "app.azulitocool2.extremeleonidax",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://127.0.0.1:1420",
@@ -14,7 +14,7 @@
       {
         "label": "main",
         "create": false,
-        "title": "OnionExtreme",
+        "title": "Extremeleonidax",
         "decorations": false,
         "width": 1040,
         "height": 700,
